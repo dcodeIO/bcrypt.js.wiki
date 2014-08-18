@@ -1,4 +1,4 @@
-# Using 8 rounds with salt=$2a$08$5gQRvqtMj4PH1z7qPw3Nt.
+### Using 8 rounds with salt=$2a$08$5gQRvqtMj4PH1z7qPw3Nt.
 bcrypt sync: 20ms
 > $2a$08$5gQRvqtMj4PH1z7qPw3Nt.wOmniaidYqIP/d3VXCjXHs6G7Zu.2YK
 bcrypt.js sync: 56ms
