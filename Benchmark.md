@@ -1,79 +1,81 @@
-### Using 8 rounds with salt=$2a$08$5gQRvqtMj4PH1z7qPw3Nt.
+# Comparing bcryptjs with bcrypt
+
+### Using 8 rounds with salt=$2a$08$DSFsWbrr/4HZ3WROGtkqgu
 bcrypt sync: 20ms
-> $2a$08$5gQRvqtMj4PH1z7qPw3Nt.wOmniaidYqIP/d3VXCjXHs6G7Zu.2YK
-bcrypt.js sync: 56ms
-> $2a$08$5gQRvqtMj4PH1z7qPw3Nt.wOmniaidYqIP/d3VXCjXHs6G7Zu.2YK
-bcrypt async: 21ms
-> $2a$08$5gQRvqtMj4PH1z7qPw3Nt.wOmniaidYqIP/d3VXCjXHs6G7Zu.2YK
-bcrypt.js async: 52ms
-> $2a$08$5gQRvqtMj4PH1z7qPw3Nt.wOmniaidYqIP/d3VXCjXHs6G7Zu.2YK
+> $2a$08$DSFsWbrr/4HZ3WROGtkqguWPltxXXE.c77947OFcDtdJ0WGu1j01q
+bcrypt.js sync: 57ms
+> $2a$08$DSFsWbrr/4HZ3WROGtkqguWPltxXXE.c77947OFcDtdJ0WGu1j01q
+bcrypt async: 20ms
+`$2a$08$DSFsWbrr/4HZ3WROGtkqguWPltxXXE.c77947OFcDtdJ0WGu1j01q`
+bcrypt.js async: 53ms
+`$2a$08$DSFsWbrr/4HZ3WROGtkqguWPltxXXE.c77947OFcDtdJ0WGu1j01q`
 
-# Using 9 rounds with salt=$2a$09$5OoYlANgfArxvAYFdXV.k.
+### Using 9 rounds with salt=$2a$09$Sxltu5Kg/p9nox6rAo0xGO
 bcrypt sync: 39ms
-> $2a$09$5OoYlANgfArxvAYFdXV.k.4fCFBn1pE3Ib9uQV3S0uhdPMFtC.1yW
+> $2a$09$Sxltu5Kg/p9nox6rAo0xGO8voFM7UoNz3NUXPrTR9hdHLY8V3rVxi
 bcrypt.js sync: 105ms
-> $2a$09$5OoYlANgfArxvAYFdXV.k.4fCFBn1pE3Ib9uQV3S0uhdPMFtC.1yW
-bcrypt async: 40ms
-> $2a$09$5OoYlANgfArxvAYFdXV.k.4fCFBn1pE3Ib9uQV3S0uhdPMFtC.1yW
-bcrypt.js async: 105ms
-> $2a$09$5OoYlANgfArxvAYFdXV.k.4fCFBn1pE3Ib9uQV3S0uhdPMFtC.1yW
+> $2a$09$Sxltu5Kg/p9nox6rAo0xGO8voFM7UoNz3NUXPrTR9hdHLY8V3rVxi
+bcrypt async: 39ms
+`$2a$09$Sxltu5Kg/p9nox6rAo0xGO8voFM7UoNz3NUXPrTR9hdHLY8V3rVxi`
+bcrypt.js async: 104ms
+`$2a$09$Sxltu5Kg/p9nox6rAo0xGO8voFM7UoNz3NUXPrTR9hdHLY8V3rVxi`
 
-# Using 10 rounds with salt=$2a$10$3IHQSJPqfzdoiUr/tjSJde
+### Using 10 rounds with salt=$2a$10$STFvzdVfl0Jr5NmTe4gJTO
 bcrypt sync: 78ms
-> $2a$10$3IHQSJPqfzdoiUr/tjSJdez0GXn3jzUONSPsF8zNfx487EcTf6qpe
+> $2a$10$STFvzdVfl0Jr5NmTe4gJTOvMj4Lpdsi9WZMt1Q42Vp3YZKTEFQNHK
 bcrypt.js sync: 208ms
-> $2a$10$3IHQSJPqfzdoiUr/tjSJdez0GXn3jzUONSPsF8zNfx487EcTf6qpe
+> $2a$10$STFvzdVfl0Jr5NmTe4gJTOvMj4Lpdsi9WZMt1Q42Vp3YZKTEFQNHK
 bcrypt async: 79ms
-> $2a$10$3IHQSJPqfzdoiUr/tjSJdez0GXn3jzUONSPsF8zNfx487EcTf6qpe
-bcrypt.js async: 208ms
-> $2a$10$3IHQSJPqfzdoiUr/tjSJdez0GXn3jzUONSPsF8zNfx487EcTf6qpe
+`$2a$10$STFvzdVfl0Jr5NmTe4gJTOvMj4Lpdsi9WZMt1Q42Vp3YZKTEFQNHK`
+bcrypt.js async: 209ms
+`$2a$10$STFvzdVfl0Jr5NmTe4gJTOvMj4Lpdsi9WZMt1Q42Vp3YZKTEFQNHK`
 
-# Using 11 rounds with salt=$2a$11$5oC6oc/kDAhc9Ev/Dr8vc.
-bcrypt sync: 157ms
-> $2a$11$5oC6oc/kDAhc9Ev/Dr8vc.U6SHbbGUXdvSF694qxkof99Skcjxc4G
-bcrypt.js sync: 415ms
-> $2a$11$5oC6oc/kDAhc9Ev/Dr8vc.U6SHbbGUXdvSF694qxkof99Skcjxc4G
+### Using 11 rounds with salt=$2a$11$3u73RmGHpM0kHWMc8XAG0O
+bcrypt sync: 155ms
+> $2a$11$3u73RmGHpM0kHWMc8XAG0OqAV6283NGqtwDBA.xgMLUqr86F.W/WW
+bcrypt.js sync: 420ms
+> $2a$11$3u73RmGHpM0kHWMc8XAG0OqAV6283NGqtwDBA.xgMLUqr86F.W/WW
 bcrypt async: 158ms
-> $2a$11$5oC6oc/kDAhc9Ev/Dr8vc.U6SHbbGUXdvSF694qxkof99Skcjxc4G
-bcrypt.js async: 425ms
-> $2a$11$5oC6oc/kDAhc9Ev/Dr8vc.U6SHbbGUXdvSF694qxkof99Skcjxc4G
+`$2a$11$3u73RmGHpM0kHWMc8XAG0OqAV6283NGqtwDBA.xgMLUqr86F.W/WW`
+bcrypt.js async: 415ms
+`$2a$11$3u73RmGHpM0kHWMc8XAG0OqAV6283NGqtwDBA.xgMLUqr86F.W/WW`
 
-# Using 12 rounds with salt=$2a$12$2nUtW8KTolM0TcWo96MLEe
-bcrypt sync: 312ms
-> $2a$12$2nUtW8KTolM0TcWo96MLEe6yiWt0OmUi37tO0YpVt8W7Xl24IzxDq
-bcrypt.js sync: 833ms
-> $2a$12$2nUtW8KTolM0TcWo96MLEe6yiWt0OmUi37tO0YpVt8W7Xl24IzxDq
-bcrypt async: 312ms
-> $2a$12$2nUtW8KTolM0TcWo96MLEe6yiWt0OmUi37tO0YpVt8W7Xl24IzxDq
-bcrypt.js async: 834ms
-> $2a$12$2nUtW8KTolM0TcWo96MLEe6yiWt0OmUi37tO0YpVt8W7Xl24IzxDq
+### Using 12 rounds with salt=$2a$12$2nbOowWGZst8Udd9/Bf3J.
+bcrypt sync: 313ms
+> $2a$12$2nbOowWGZst8Udd9/Bf3J.Bx/crERXDE6SD46.wPUdDjKTwLGWsu6
+bcrypt.js sync: 841ms
+> $2a$12$2nbOowWGZst8Udd9/Bf3J.Bx/crERXDE6SD46.wPUdDjKTwLGWsu6
+bcrypt async: 318ms
+`$2a$12$2nbOowWGZst8Udd9/Bf3J.Bx/crERXDE6SD46.wPUdDjKTwLGWsu6`
+bcrypt.js async: 843ms
+`$2a$12$2nbOowWGZst8Udd9/Bf3J.Bx/crERXDE6SD46.wPUdDjKTwLGWsu6`
 
-# Using 13 rounds with salt=$2a$13$.Eazvc/cPNSgssZIE9z1Me
-bcrypt sync: 624ms
-> $2a$13$.Eazvc/cPNSgssZIE9z1MeZBKoT.KvsaDgmPNNnl6EBTNlJopseou
-bcrypt.js sync: 1659ms
-> $2a$13$.Eazvc/cPNSgssZIE9z1MeZBKoT.KvsaDgmPNNnl6EBTNlJopseou
-bcrypt async: 629ms
-> $2a$13$.Eazvc/cPNSgssZIE9z1MeZBKoT.KvsaDgmPNNnl6EBTNlJopseou
-bcrypt.js async: 1658ms
-> $2a$13$.Eazvc/cPNSgssZIE9z1MeZBKoT.KvsaDgmPNNnl6EBTNlJopseou
+### Using 13 rounds with salt=$2a$13$x0yi9YfiFoOHthnvuVMeuO
+bcrypt sync: 634ms
+> $2a$13$x0yi9YfiFoOHthnvuVMeuO3VUmViV8fvrXKIBMMfTnG3qwRTxn5rC
+bcrypt.js sync: 1686ms
+> $2a$13$x0yi9YfiFoOHthnvuVMeuO3VUmViV8fvrXKIBMMfTnG3qwRTxn5rC
+bcrypt async: 636ms
+`$2a$13$x0yi9YfiFoOHthnvuVMeuO3VUmViV8fvrXKIBMMfTnG3qwRTxn5rC`
+bcrypt.js async: 1669ms
+`$2a$13$x0yi9YfiFoOHthnvuVMeuO3VUmViV8fvrXKIBMMfTnG3qwRTxn5rC`
 
-# Using 14 rounds with salt=$2a$14$gZjyonq0OWApROncv.kH7u
-bcrypt sync: 1242ms
-> $2a$14$gZjyonq0OWApROncv.kH7uKx5aft0JO2X/jAg5f5vF/n6GgjwryHe
-bcrypt.js sync: 3323ms
-> $2a$14$gZjyonq0OWApROncv.kH7uKx5aft0JO2X/jAg5f5vF/n6GgjwryHe
-bcrypt async: 1252ms
-> $2a$14$gZjyonq0OWApROncv.kH7uKx5aft0JO2X/jAg5f5vF/n6GgjwryHe
-bcrypt.js async: 3377ms
-> $2a$14$gZjyonq0OWApROncv.kH7uKx5aft0JO2X/jAg5f5vF/n6GgjwryHe
+### Using 14 rounds with salt=$2a$14$hCY3mT02ENLbbt2SD.AeqO
+bcrypt sync: 1274ms
+> $2a$14$hCY3mT02ENLbbt2SD.AeqOcoqS..mdYpE89PTwhNAE18go8j1fpUS
+bcrypt.js sync: 3339ms
+> $2a$14$hCY3mT02ENLbbt2SD.AeqOcoqS..mdYpE89PTwhNAE18go8j1fpUS
+bcrypt async: 1260ms
+`$2a$14$hCY3mT02ENLbbt2SD.AeqOcoqS..mdYpE89PTwhNAE18go8j1fpUS`
+bcrypt.js async: 3344ms
+`$2a$14$hCY3mT02ENLbbt2SD.AeqOcoqS..mdYpE89PTwhNAE18go8j1fpUS`
 
-# Using 15 rounds with salt=$2a$15$SPdT7enn.juN3cEToQaJ1O
-bcrypt sync: 2514ms
-> $2a$15$SPdT7enn.juN3cEToQaJ1O1qmwabXUpOLq6JKSzUFClqhcsY8xzGm
-bcrypt.js sync: 6711ms
-> $2a$15$SPdT7enn.juN3cEToQaJ1O1qmwabXUpOLq6JKSzUFClqhcsY8xzGm
-bcrypt async: 2493ms
-> $2a$15$SPdT7enn.juN3cEToQaJ1O1qmwabXUpOLq6JKSzUFClqhcsY8xzGm
-bcrypt.js async: 6702ms
-> $2a$15$SPdT7enn.juN3cEToQaJ1O1qmwabXUpOLq6JKSzUFClqhcsY8xzGm
+### Using 15 rounds with salt=$2a$15$ZQM2vsTA1KKdWQGiTfFFKe
+bcrypt sync: 2503ms
+> $2a$15$ZQM2vsTA1KKdWQGiTfFFKe/o0RAfiYmwlqM9TFFTYuK4qTT1p8mJy
+bcrypt.js sync: 6682ms
+> $2a$15$ZQM2vsTA1KKdWQGiTfFFKe/o0RAfiYmwlqM9TFFTYuK4qTT1p8mJy
+bcrypt async: 2518ms
+`$2a$15$ZQM2vsTA1KKdWQGiTfFFKe/o0RAfiYmwlqM9TFFTYuK4qTT1p8mJy`
+bcrypt.js async: 6667ms
+`$2a$15$ZQM2vsTA1KKdWQGiTfFFKe/o0RAfiYmwlqM9TFFTYuK4qTT1p8mJy`
