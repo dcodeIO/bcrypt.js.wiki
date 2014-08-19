@@ -1,5 +1,7 @@
 Run it yourself: `npm install bcrypt && node tests/bench.js`.
 
+Using node v0.10.30 on an Intel Core i7-2600K:
+
 #### Using 8 rounds
 Salt: `$2a$08$lVfoTmne3l41NmhDTW7a2.`  
 * **bcrypt** sync: 20ms
