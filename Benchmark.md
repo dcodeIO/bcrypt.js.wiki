@@ -1,6 +1,6 @@
 Run it yourself: `npm install bcrypt && node tests/bench`.
 
-bcrypt.js 2.4.2 compared to bcrypt 1.0.2 on node v6.9.1, Intel Core i7-2600K, Win 10:
+bcrypt.js 2.4.2 compared to bcrypt 1.0.2 on node v6.9.1, Intel Core i7-2600K,, Win 10:
 
 #### Using 8 rounds
 Salt: `$2a$08$4q/B.km2lR7ALNbzbtRLCO`
